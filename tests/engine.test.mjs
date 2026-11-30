@@ -18,7 +18,7 @@ test('Malformed freshness must not be fresh',()=>{assert.equal(signals({stale_af
 test('Expiry boundary is stale',()=>{assert.equal(signals({stale_after:'2026-11-30T12:00:00Z'}).freshness,'stale');});
 test('Supersession can recover a replacement absent from original retrieval',()=>{
  const old=docs.find(d=>d.id==='policies/returns-2025');
- const rows=assess('headphones',[{doc:old,score:1,matched:[]}],docs,'okf');
+ const rows=assess([{doc:old,score:1,matched:[]}],docs,'okf');
  assert.ok(rows.some(r=>r.doc.id==='policies/returns-current'&&r.accepted));
  assert.equal(rows.find(r=>r.doc.id===old.id).accepted,false);
 });
