@@ -91,6 +91,17 @@ Run `npm test` for reproducible checks. The website’s Evaluation tab executes 
 
 These are curated behavior checks, not an independent benchmark. Lexical retrieval can miss paraphrases and can select tangential information when words overlap. Extraction can still contain conflicting statements. Human-reviewed metadata is self-reported demonstration data, not cryptographic verification.
 
+### Retrieval baseline
+
+Run `node scripts/evaluate-retrieval.mjs` to compare both modes on six answerable paraphrases and six questions the policies do not cover. The script prints each question, the expected source or abstention, and the observed result.
+
+| Mode | Expected source cited | Correct abstention |
+| --- | ---: | ---: |
+| Basic RAG | 0/6 | 5/6 |
+| OKF-aware RAG | 0/6 | 5/6 |
+
+Both modes missed the six paraphrased questions. Both also cited the general cancellation policy for a question about cancelling only one item, which the policy does not address. The modes share lexical retrieval, and the OKF check accepts the current, reviewed cancellation policy even though the passage does not answer that specific question. Source citation measures whether the expected policy appeared among the citations. It does not measure whether an answer is fully supported.
+
 ## Repository map
 
 - `src/`: interactive evidence lab, knowledge explorer, evaluations, explanations.
@@ -110,6 +121,6 @@ These are curated behavior checks, not an independent benchmark. Lexical retriev
 
 ## Next experiments
 
-Use embeddings and a reranker; evaluate paraphrases and false positive retrieval; detect contradictory excerpts; add a live-model UI through a protected backend; measure answer support and latency separately. These are future extensions, not implemented capabilities.
+Use embeddings and a reranker; compare retrieval changes against the paraphrase and abstention baseline; detect contradictory excerpts; add a live-model UI through a protected backend; measure answer support and latency separately. These are future extensions, not implemented capabilities.
 
 MIT licensed. Independent educational project; not affiliated with Google or LangChain.

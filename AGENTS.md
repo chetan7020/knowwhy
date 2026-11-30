@@ -11,4 +11,4 @@ KnowWhy is a small RAG demo that compares basic retrieval with evidence selectio
 
 ## Next milestone
 
-Evaluate retrieval on paraphrased questions and questions outside the corpus before changing the retrieval strategy. Track source selection and abstention for both modes, then compare any retrieval change against the existing baseline.
+Run `node scripts/evaluate-retrieval.mjs` before changing retrieval. Compare expected-source citations and abstention for both modes against the baseline in README.md.
