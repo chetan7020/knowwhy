@@ -1,0 +1,309 @@
+[
+  {
+    "id": "policies/cancellation",
+    "path": "policies/cancellation.md",
+    "type": "Policy",
+    "title": "Order cancellation",
+    "status": "stable",
+    "generated": {
+      "by": "human:demo-editor",
+      "at": "2026-10-01T10:00:00Z"
+    },
+    "stale_after": "2027-02-01T00:00:00Z",
+    "sources": [
+      {
+        "resource": "/references/store-handbook.md",
+        "title": "Fictional store handbook"
+      }
+    ],
+    "verified": [
+      {
+        "by": "human:demo-reviewer",
+        "at": "2026-10-02T10:00:00Z"
+      }
+    ],
+    "body": "You can cancel an order before dispatch from your order page. After dispatch, contact support to discuss available options.\n\nSee the [store handbook](/references/store-handbook.md).",
+    "raw": "---\n{\n  \"type\": \"Policy\",\n  \"title\": \"Order cancellation\",\n  \"status\": \"stable\",\n  \"generated\": {\n    \"by\": \"human:demo-editor\",\n    \"at\": \"2026-10-01T10:00:00Z\"\n  },\n  \"stale_after\": \"2027-02-01T00:00:00Z\",\n  \"sources\": [\n    {\n      \"resource\": \"/references/store-handbook.md\",\n      \"title\": \"Fictional store handbook\"\n    }\n  ],\n  \"verified\": [\n    {\n      \"by\": \"human:demo-reviewer\",\n      \"at\": \"2026-10-02T10:00:00Z\"\n    }\n  ]\n}\n---\n\nYou can cancel an order before dispatch from your order page. After dispatch, contact support to discuss available options.\n\nSee the [store handbook](/references/store-handbook.md).\n"
+  },
+  {
+    "id": "policies/defective",
+    "path": "policies/defective.md",
+    "type": "Policy",
+    "title": "Faulty or damaged items",
+    "status": "stable",
+    "generated": {
+      "by": "human:demo-editor",
+      "at": "2026-10-01T10:00:00Z"
+    },
+    "stale_after": "2027-02-01T00:00:00Z",
+    "sources": [
+      {
+        "resource": "/references/store-handbook.md",
+        "title": "Fictional store handbook"
+      }
+    ],
+    "verified": [
+      {
+        "by": "human:demo-reviewer",
+        "at": "2026-10-02T10:00:00Z"
+      }
+    ],
+    "body": "Report faulty or damaged headphones within 7 days of delivery. Support will arrange an inspection and, if the defect is confirmed, offer a replacement or refund.\n\nSee the [store handbook](/references/store-handbook.md).",
+    "raw": "---\n{\n  \"type\": \"Policy\",\n  \"title\": \"Faulty or damaged items\",\n  \"status\": \"stable\",\n  \"generated\": {\n    \"by\": \"human:demo-editor\",\n    \"at\": \"2026-10-01T10:00:00Z\"\n  },\n  \"stale_after\": \"2027-02-01T00:00:00Z\",\n  \"sources\": [\n    {\n      \"resource\": \"/references/store-handbook.md\",\n      \"title\": \"Fictional store handbook\"\n    }\n  ],\n  \"verified\": [\n    {\n      \"by\": \"human:demo-reviewer\",\n      \"at\": \"2026-10-02T10:00:00Z\"\n    }\n  ]\n}\n---\n\nReport faulty or damaged headphones within 7 days of delivery. Support will arrange an inspection and, if the defect is confirmed, offer a replacement or refund.\n\nSee the [store handbook](/references/store-handbook.md).\n"
+  },
+  {
+    "id": "policies/express",
+    "path": "policies/express.md",
+    "type": "Policy",
+    "title": "Express delivery · review overdue",
+    "status": "stable",
+    "generated": {
+      "by": "human:demo-editor",
+      "at": "2026-01-01T10:00:00Z"
+    },
+    "stale_after": "2026-11-01T00:00:00Z",
+    "sources": [
+      {
+        "resource": "/references/store-handbook.md",
+        "title": "Fictional store handbook"
+      }
+    ],
+    "verified": [
+      {
+        "by": "human:demo-reviewer",
+        "at": "2026-01-02T10:00:00Z"
+      }
+    ],
+    "body": "Express delivery takes 1 to 2 business days in selected cities and costs ₹149. This information needs a new review before it is used as current guidance.\n\nSee the [store handbook](/references/store-handbook.md).",
+    "raw": "---\n{\n  \"type\": \"Policy\",\n  \"title\": \"Express delivery · review overdue\",\n  \"status\": \"stable\",\n  \"generated\": {\n    \"by\": \"human:demo-editor\",\n    \"at\": \"2026-01-01T10:00:00Z\"\n  },\n  \"stale_after\": \"2026-11-01T00:00:00Z\",\n  \"sources\": [\n    {\n      \"resource\": \"/references/store-handbook.md\",\n      \"title\": \"Fictional store handbook\"\n    }\n  ],\n  \"verified\": [\n    {\n      \"by\": \"human:demo-reviewer\",\n      \"at\": \"2026-01-02T10:00:00Z\"\n    }\n  ]\n}\n---\n\nExpress delivery takes 1 to 2 business days in selected cities and costs ₹149. This information needs a new review before it is used as current guidance.\n\nSee the [store handbook](/references/store-handbook.md).\n"
+  },
+  {
+    "id": "policies/gift",
+    "path": "policies/gift.md",
+    "type": "Policy",
+    "title": "Gift wrapping · edited after review",
+    "status": "stable",
+    "generated": {
+      "by": "human:demo-editor",
+      "at": "2026-11-20T10:00:00Z"
+    },
+    "stale_after": "2027-02-01T00:00:00Z",
+    "sources": [
+      {
+        "resource": "/references/store-handbook.md",
+        "title": "Fictional store handbook"
+      }
+    ],
+    "verified": [
+      {
+        "by": "human:demo-reviewer",
+        "at": "2026-10-01T10:00:00Z"
+      }
+    ],
+    "body": "Gift wrapping costs ₹79 per item. This price was edited after the recorded human review.\n\nSee the [store handbook](/references/store-handbook.md).",
+    "raw": "---\n{\n  \"type\": \"Policy\",\n  \"title\": \"Gift wrapping · edited after review\",\n  \"status\": \"stable\",\n  \"generated\": {\n    \"by\": \"human:demo-editor\",\n    \"at\": \"2026-11-20T10:00:00Z\"\n  },\n  \"stale_after\": \"2027-02-01T00:00:00Z\",\n  \"sources\": [\n    {\n      \"resource\": \"/references/store-handbook.md\",\n      \"title\": \"Fictional store handbook\"\n    }\n  ],\n  \"verified\": [\n    {\n      \"by\": \"human:demo-reviewer\",\n      \"at\": \"2026-10-01T10:00:00Z\"\n    }\n  ]\n}\n---\n\nGift wrapping costs ₹79 per item. This price was edited after the recorded human review.\n\nSee the [store handbook](/references/store-handbook.md).\n"
+  },
+  {
+    "id": "policies/refunds",
+    "path": "policies/refunds.md",
+    "type": "Policy",
+    "title": "Refund processing",
+    "status": "stable",
+    "generated": {
+      "by": "human:demo-editor",
+      "at": "2026-10-01T10:00:00Z"
+    },
+    "stale_after": "2027-02-01T00:00:00Z",
+    "sources": [
+      {
+        "resource": "/references/store-handbook.md",
+        "title": "Fictional store handbook"
+      }
+    ],
+    "verified": [
+      {
+        "by": "human:demo-reviewer",
+        "at": "2026-10-02T10:00:00Z"
+      }
+    ],
+    "body": "Refunds are issued to the original payment method within 5 to 7 business days after the returned item passes inspection.\n\nSee the [store handbook](/references/store-handbook.md).",
+    "raw": "---\n{\n  \"type\": \"Policy\",\n  \"title\": \"Refund processing\",\n  \"status\": \"stable\",\n  \"generated\": {\n    \"by\": \"human:demo-editor\",\n    \"at\": \"2026-10-01T10:00:00Z\"\n  },\n  \"stale_after\": \"2027-02-01T00:00:00Z\",\n  \"sources\": [\n    {\n      \"resource\": \"/references/store-handbook.md\",\n      \"title\": \"Fictional store handbook\"\n    }\n  ],\n  \"verified\": [\n    {\n      \"by\": \"human:demo-reviewer\",\n      \"at\": \"2026-10-02T10:00:00Z\"\n    }\n  ]\n}\n---\n\nRefunds are issued to the original payment method within 5 to 7 business days after the returned item passes inspection.\n\nSee the [store handbook](/references/store-handbook.md).\n"
+  },
+  {
+    "id": "policies/returns-2025",
+    "path": "policies/returns-2025.md",
+    "type": "Policy",
+    "title": "Returns policy · 2025 archive",
+    "status": "deprecated",
+    "generated": {
+      "by": "human:demo-editor",
+      "at": "2025-03-01T10:00:00Z"
+    },
+    "stale_after": "2026-01-01T00:00:00Z",
+    "sources": [
+      {
+        "resource": "/references/store-handbook.md",
+        "title": "Fictional store handbook"
+      }
+    ],
+    "verified": [
+      {
+        "by": "human:demo-reviewer",
+        "at": "2025-03-02T10:00:00Z"
+      }
+    ],
+    "superseded_by": "/policies/returns-current.md",
+    "body": "Opened headphones can be returned within 30 days of delivery, even after opening the box. Include the original accessories and invoice.\n\nSee the [store handbook](/references/store-handbook.md).",
+    "raw": "---\n{\n  \"type\": \"Policy\",\n  \"title\": \"Returns policy · 2025 archive\",\n  \"status\": \"deprecated\",\n  \"generated\": {\n    \"by\": \"human:demo-editor\",\n    \"at\": \"2025-03-01T10:00:00Z\"\n  },\n  \"stale_after\": \"2026-01-01T00:00:00Z\",\n  \"sources\": [\n    {\n      \"resource\": \"/references/store-handbook.md\",\n      \"title\": \"Fictional store handbook\"\n    }\n  ],\n  \"verified\": [\n    {\n      \"by\": \"human:demo-reviewer\",\n      \"at\": \"2025-03-02T10:00:00Z\"\n    }\n  ],\n  \"superseded_by\": \"/policies/returns-current.md\"\n}\n---\n\nOpened headphones can be returned within 30 days of delivery, even after opening the box. Include the original accessories and invoice.\n\nSee the [store handbook](/references/store-handbook.md).\n"
+  },
+  {
+    "id": "policies/returns-current",
+    "path": "policies/returns-current.md",
+    "type": "Policy",
+    "title": "Headphone returns · current",
+    "status": "stable",
+    "generated": {
+      "by": "human:demo-editor",
+      "at": "2026-11-01T10:00:00Z"
+    },
+    "stale_after": "2027-02-01T00:00:00Z",
+    "sources": [
+      {
+        "resource": "/references/store-handbook.md",
+        "title": "Fictional store handbook"
+      }
+    ],
+    "verified": [
+      {
+        "by": "human:demo-reviewer",
+        "at": "2026-11-02T10:00:00Z"
+      }
+    ],
+    "body": "Opened headphones cannot be returned for a change of mind. Unopened headphones can be returned within 14 days of delivery. Faulty headphones follow the defective-item policy.\n\nSee the [store handbook](/references/store-handbook.md).",
+    "raw": "---\n{\n  \"type\": \"Policy\",\n  \"title\": \"Headphone returns · current\",\n  \"status\": \"stable\",\n  \"generated\": {\n    \"by\": \"human:demo-editor\",\n    \"at\": \"2026-11-01T10:00:00Z\"\n  },\n  \"stale_after\": \"2027-02-01T00:00:00Z\",\n  \"sources\": [\n    {\n      \"resource\": \"/references/store-handbook.md\",\n      \"title\": \"Fictional store handbook\"\n    }\n  ],\n  \"verified\": [\n    {\n      \"by\": \"human:demo-reviewer\",\n      \"at\": \"2026-11-02T10:00:00Z\"\n    }\n  ]\n}\n---\n\nOpened headphones cannot be returned for a change of mind. Unopened headphones can be returned within 14 days of delivery. Faulty headphones follow the defective-item policy.\n\nSee the [store handbook](/references/store-handbook.md).\n"
+  },
+  {
+    "id": "policies/returns-draft",
+    "path": "policies/returns-draft.md",
+    "type": "Policy",
+    "title": "Proposed holiday returns",
+    "status": "draft",
+    "generated": {
+      "by": "human:demo-editor",
+      "at": "2026-11-20T10:00:00Z"
+    },
+    "stale_after": "2027-01-15T00:00:00Z",
+    "sources": [
+      {
+        "resource": "/references/store-handbook.md",
+        "title": "Fictional store handbook"
+      }
+    ],
+    "body": "Opened headphones may be returned within 60 days during the proposed holiday promotion. This proposal is not an active policy.\n\nSee the [store handbook](/references/store-handbook.md).",
+    "raw": "---\n{\n  \"type\": \"Policy\",\n  \"title\": \"Proposed holiday returns\",\n  \"status\": \"draft\",\n  \"generated\": {\n    \"by\": \"human:demo-editor\",\n    \"at\": \"2026-11-20T10:00:00Z\"\n  },\n  \"stale_after\": \"2027-01-15T00:00:00Z\",\n  \"sources\": [\n    {\n      \"resource\": \"/references/store-handbook.md\",\n      \"title\": \"Fictional store handbook\"\n    }\n  ]\n}\n---\n\nOpened headphones may be returned within 60 days during the proposed holiday promotion. This proposal is not an active policy.\n\nSee the [store handbook](/references/store-handbook.md).\n"
+  },
+  {
+    "id": "policies/shipping-free",
+    "path": "policies/shipping-free.md",
+    "type": "Policy",
+    "title": "Delivery charges",
+    "status": "stable",
+    "generated": {
+      "by": "human:demo-editor",
+      "at": "2026-10-01T10:00:00Z"
+    },
+    "stale_after": "2027-02-01T00:00:00Z",
+    "sources": [
+      {
+        "resource": "/references/store-handbook.md",
+        "title": "Fictional store handbook"
+      }
+    ],
+    "verified": [
+      {
+        "by": "human:demo-reviewer",
+        "at": "2026-10-02T10:00:00Z"
+      }
+    ],
+    "body": "Delivery is free for orders of ₹999 or more within India. Orders below ₹999 have a ₹49 delivery charge.\n\nSee the [store handbook](/references/store-handbook.md).",
+    "raw": "---\n{\n  \"type\": \"Policy\",\n  \"title\": \"Delivery charges\",\n  \"status\": \"stable\",\n  \"generated\": {\n    \"by\": \"human:demo-editor\",\n    \"at\": \"2026-10-01T10:00:00Z\"\n  },\n  \"stale_after\": \"2027-02-01T00:00:00Z\",\n  \"sources\": [\n    {\n      \"resource\": \"/references/store-handbook.md\",\n      \"title\": \"Fictional store handbook\"\n    }\n  ],\n  \"verified\": [\n    {\n      \"by\": \"human:demo-reviewer\",\n      \"at\": \"2026-10-02T10:00:00Z\"\n    }\n  ]\n}\n---\n\nDelivery is free for orders of ₹999 or more within India. Orders below ₹999 have a ₹49 delivery charge.\n\nSee the [store handbook](/references/store-handbook.md).\n"
+  },
+  {
+    "id": "policies/shipping",
+    "path": "policies/shipping.md",
+    "type": "Policy",
+    "title": "Standard delivery",
+    "status": "stable",
+    "generated": {
+      "by": "human:demo-editor",
+      "at": "2026-10-01T10:00:00Z"
+    },
+    "stale_after": "2027-02-01T00:00:00Z",
+    "sources": [
+      {
+        "resource": "/references/store-handbook.md",
+        "title": "Fictional store handbook"
+      }
+    ],
+    "verified": [
+      {
+        "by": "human:demo-reviewer",
+        "at": "2026-10-02T10:00:00Z"
+      }
+    ],
+    "body": "Standard delivery takes 3 to 5 business days within India. Tracking becomes available after dispatch.\n\nSee the [store handbook](/references/store-handbook.md).",
+    "raw": "---\n{\n  \"type\": \"Policy\",\n  \"title\": \"Standard delivery\",\n  \"status\": \"stable\",\n  \"generated\": {\n    \"by\": \"human:demo-editor\",\n    \"at\": \"2026-10-01T10:00:00Z\"\n  },\n  \"stale_after\": \"2027-02-01T00:00:00Z\",\n  \"sources\": [\n    {\n      \"resource\": \"/references/store-handbook.md\",\n      \"title\": \"Fictional store handbook\"\n    }\n  ],\n  \"verified\": [\n    {\n      \"by\": \"human:demo-reviewer\",\n      \"at\": \"2026-10-02T10:00:00Z\"\n    }\n  ]\n}\n---\n\nStandard delivery takes 3 to 5 business days within India. Tracking becomes available after dispatch.\n\nSee the [store handbook](/references/store-handbook.md).\n"
+  },
+  {
+    "id": "policies/support",
+    "path": "policies/support.md",
+    "type": "Policy",
+    "title": "Contact support",
+    "status": "stable",
+    "generated": {
+      "by": "human:demo-editor",
+      "at": "2026-10-01T10:00:00Z"
+    },
+    "stale_after": "2027-02-01T00:00:00Z",
+    "sources": [
+      {
+        "resource": "/references/store-handbook.md",
+        "title": "Fictional store handbook"
+      }
+    ],
+    "verified": [
+      {
+        "by": "human:demo-reviewer",
+        "at": "2026-10-02T10:00:00Z"
+      }
+    ],
+    "body": "Contact the fictional store support team from the Help section in your order page. Support hours are Monday to Saturday, 9 am to 6 pm IST.\n\nSee the [store handbook](/references/store-handbook.md).",
+    "raw": "---\n{\n  \"type\": \"Policy\",\n  \"title\": \"Contact support\",\n  \"status\": \"stable\",\n  \"generated\": {\n    \"by\": \"human:demo-editor\",\n    \"at\": \"2026-10-01T10:00:00Z\"\n  },\n  \"stale_after\": \"2027-02-01T00:00:00Z\",\n  \"sources\": [\n    {\n      \"resource\": \"/references/store-handbook.md\",\n      \"title\": \"Fictional store handbook\"\n    }\n  ],\n  \"verified\": [\n    {\n      \"by\": \"human:demo-reviewer\",\n      \"at\": \"2026-10-02T10:00:00Z\"\n    }\n  ]\n}\n---\n\nContact the fictional store support team from the Help section in your order page. Support hours are Monday to Saturday, 9 am to 6 pm IST.\n\nSee the [store handbook](/references/store-handbook.md).\n"
+  },
+  {
+    "id": "policies/warranty",
+    "path": "policies/warranty.md",
+    "type": "Policy",
+    "title": "Headphone warranty",
+    "status": "stable",
+    "generated": {
+      "by": "human:demo-editor",
+      "at": "2026-10-01T10:00:00Z"
+    },
+    "stale_after": "2027-02-01T00:00:00Z",
+    "sources": [
+      {
+        "resource": "/references/store-handbook.md",
+        "title": "Fictional store handbook"
+      }
+    ],
+    "verified": [
+      {
+        "by": "human:demo-reviewer",
+        "at": "2026-10-02T10:00:00Z"
+      }
+    ],
+    "body": "Headphones include a 12-month warranty for manufacturing defects. Accidental damage and liquid damage are excluded. Keep your invoice to make a warranty claim.\n\nSee the [store handbook](/references/store-handbook.md).",
+    "raw": "---\n{\n  \"type\": \"Policy\",\n  \"title\": \"Headphone warranty\",\n  \"status\": \"stable\",\n  \"generated\": {\n    \"by\": \"human:demo-editor\",\n    \"at\": \"2026-10-01T10:00:00Z\"\n  },\n  \"stale_after\": \"2027-02-01T00:00:00Z\",\n  \"sources\": [\n    {\n      \"resource\": \"/references/store-handbook.md\",\n      \"title\": \"Fictional store handbook\"\n    }\n  ],\n  \"verified\": [\n    {\n      \"by\": \"human:demo-reviewer\",\n      \"at\": \"2026-10-02T10:00:00Z\"\n    }\n  ]\n}\n---\n\nHeadphones include a 12-month warranty for manufacturing defects. Accidental damage and liquid damage are excluded. Keep your invoice to make a warranty claim.\n\nSee the [store handbook](/references/store-handbook.md).\n"
+  }
+]

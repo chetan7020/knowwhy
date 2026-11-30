@@ -1,0 +1,17 @@
+[
+ {"question":"Can I return headphones after opening the box?","source":"policies/returns-current","abstained":false},
+ {"question":"Can I return opened headphones?","source":"policies/returns-current","abstained":false},
+ {"question":"What is the headphone warranty?","source":"policies/warranty","abstained":false},
+ {"question":"Are manufacturing defects covered by warranty?","source":"policies/warranty","abstained":false},
+ {"question":"How long do refunds take?","source":"policies/refunds","abstained":false},
+ {"question":"Where are refunds issued?","source":"policies/refunds","abstained":false},
+ {"question":"How long is standard delivery?","source":"policies/shipping","abstained":false},
+ {"question":"Is delivery free?","source":"policies/shipping-free","abstained":false},
+ {"question":"Can I cancel before dispatch?","source":"policies/cancellation","abstained":false},
+ {"question":"How do I report faulty headphones?","source":"policies/defective","abstained":false},
+ {"question":"What are support hours?","source":"policies/support","abstained":false},
+ {"question":"How much is express delivery?","abstained":true},
+ {"question":"How much is gift wrapping?","abstained":true},
+ {"question":"Do you offer international delivery?","abstained":true},
+ {"question":"Can I pay with cryptocurrency?","abstained":true}
+]
